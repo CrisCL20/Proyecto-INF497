@@ -1,0 +1,16 @@
+\begin{table}[!htbp]
+\caption{Comparativa de Modelos de Regresión Espacial para el Año 2022}
+\label{tab:modelos_2022}
+\begin{tabular}{lcccccccc}
+\toprule
+ & \multicolumn{4}{c}{pct_near_transport} & \multicolumn{4}{c}{pct_near_school} \\
+ & Param. espacial & Pseudo-R² & Moran I residuos & p-valor Moran & Param. espacial & Pseudo-R² & Moran I residuos & p-valor Moran \\
+Modelo &  &  &  &  &  &  &  &  \\
+\midrule
+\textbf{OLS} & — & 0.409000 & 0.409700 & 0.001000 & — & 0.293000 & 0.350800 & 0.001000 \\
+\textbf{SLX} & $\gamma$ (lag de X) & 0.452000 & 0.436400 & 0.001000 & $\gamma$ (lag de X) & 0.372000 & 0.397900 & 0.001000 \\
+\textbf{SEM} & $\lambda$ = 0.984 & 0.128000 & 0.107900 & 0.001000 & $\lambda$ = 0.990 & 0.042000 & 0.110700 & 0.001000 \\
+\textbf{SAR} & $\rho$ = 0.097 & 0.453000 & 0.378800 & 0.001000 & $\rho$ = 1.135 & 0.627000 & 0.085800 & 0.001000 \\
+\bottomrule
+\end{tabular}
+\end{table}

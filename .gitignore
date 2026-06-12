@@ -1,0 +1,8 @@
+### python venv
+.venv
+**/__pycache__/
+
+### large files
+data/casen/20*
+data/C17/R05/*
+!data/C17/R05/ZONA_C17.shp
