@@ -20,7 +20,7 @@ def process_zone_data(zonas_path, micro_areas, micro_geo):
     
     ### --- Filtrar provincias
     gdf_zona = gdf_zona.loc[lambda x: ~x.NOM_PROVIN.isin(['ISLA DE PASCUA'])]
-    gdf_zona.to_crs(epsg=4326, inplace=True)
+    gdf_zona.to_crs(epsg=32719, inplace=True)
     
     ### --- castear a enteros columnas de identificadores
     cols_int = ["REGION", "PROVINCIA", "COMUNA", "DISTRITO"]
